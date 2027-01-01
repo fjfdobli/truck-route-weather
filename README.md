@@ -6,11 +6,11 @@
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-9-007FFF?logo=mui&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-1.9-199900?logo=leaflet&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-91%20passing-2E7D32)
+![Tests](https://img.shields.io/badge/tests-93%20passing-2E7D32)
 
 Compare three truck routes by the weather the truck will actually meet. Each route is checked every 10, 25 or 50 miles at the truck's estimated arrival time, rated with the brief's risk and load rules, and ranked so the safest reasonable route comes first.
 
-**Live app:** _link added at deployment_
+**Live app:** the hosted demo on Render is paused. Run it locally with the [Quick start](#quick-start).
 
 ![Denver to Salt Lake City: three routes on the map, the recommended one in blue, with the hour-by-hour schedule on the right](docs/screenshot.png)
 
@@ -183,8 +183,8 @@ Both apps run with no configuration. To change a setting, set it as an environme
 ## Tests and checks
 
 ```bash
-cd backend && python manage.py test tests     # 67 tests
-cd frontend && npm test                       # 23 tests
+cd backend && python manage.py test tests     # 69 tests
+cd frontend && npm test                       # 24 tests
 cd frontend && npm run lint                   # oxlint
 cd backend && ruff check . && ruff format --check .   # needs: pip install -r requirements-dev.txt
 ```
